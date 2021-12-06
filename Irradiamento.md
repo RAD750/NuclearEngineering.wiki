@@ -14,3 +14,13 @@ Cobalto-60 | Steel blanket | 7500 | radioterapia, colore, sterilizzazione cibo |
 Iodio-131 |  Plutonium blanket | 8200 | radioterapia | 46000 | beta
 Stronzio-90 | Uranium blanket | 800 | RTG | 5217 | beta
 Plutonio-238 | Lightly enriched uranium blanket | 12000 | RTG | 644 | alfa
+
+## Come irradiare?
+
+Dopo aver craftato i [blanket](https://github.com/RAD750/NuclearEngineering/wiki/blanket), essi vanno introdotti in un reattore di arricchimento in modo similare a come già si agisce per riarricchire le scorie. 
+
+Il reattore deve essere il più caldo possibile per ottimizzare i tempi di arricchimento.
+
+La **Electrosila** ha deciso di donare il design del suo reattore BN-45 che rappresenta un buon punto di partenza per eventuali miglioramenti:
+ 
+![immagine](https://user-images.githubusercontent.com/12469744/144833437-720c8a45-6c36-40cd-892b-442f3cdc587b.png)
