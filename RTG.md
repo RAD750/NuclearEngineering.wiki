@@ -4,6 +4,9 @@ Tutte particolarità di fornire energia ininterrottamente per lunghissimi period
 
 Ad esempio, le RTG possono essere impiegate per alimentare macchinari MFR a Northwood o similari, al posto di usare le pile.
 
+***AVVERTENZA IMPORTANTE***
+Le RTG **non devono mai essere smontate con qualunque altro metodo che non sia fare clic destro con la Wrench**. Il non rispetto di questa regola, come ad esempio rompendo la RTG con un piccone, **comporta la rottura delle capsule di materiale radioattivo e una rapida morte**.
+
 ## Funzionamento
 
 Le RTG vengono craftate nuove (vedere in basso per gli oggetti utilizzati).
