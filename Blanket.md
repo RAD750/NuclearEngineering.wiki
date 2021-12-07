@@ -20,7 +20,7 @@ Per quanto riguarda i prodotti e gli usi di essi, si veda la [pagina](https://gi
 
 ## Blanket irradiati
 
-Una volta che il processo di irradiamento, il cui tempo divede dall'[isotopo](https://github.com/RAD750/NuclearEngineering/wiki/isotopo) desiderato, è terminato, il blanket assume un aspetto luminescente come sotto, oltre a diventare [radioattivo](https://github.com/RAD750/NuclearEngineering/wiki/radioattività):
+Una volta che il processo di irradiamento, il cui tempo divede dall'[isotopo](https://github.com/RAD750/NuclearEngineering/wiki/isotopo) desiderato, è terminato, il blanket assume un aspetto luminescente come sotto, oltre a diventare [radioattivo](https://github.com/RAD750/NuclearEngineering/wiki/Isotopo#radioattivit%C3%A0):
 
 ![immagine](https://user-images.githubusercontent.com/12469744/144979629-48eef6df-8b4f-4d81-bc5a-96b86e33eca3.png)
 
