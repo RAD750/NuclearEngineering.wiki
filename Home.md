@@ -12,7 +12,7 @@ _RTG Beta-M al faro di Capo Navarin_
 
 ## Come si inizia?
 
-Leggi la [guida rapida](https://github.com/RAD750/NuclearEngineering/wiki/guida-rapida)
+Leggi la [guida rapida](https://github.com/RAD750/NuclearEngineering/wiki/Guida-rapida-per-iniziare-con-la-mod)
 
 ## Oggetti implementati:
 
