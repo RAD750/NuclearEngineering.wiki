@@ -16,12 +16,12 @@ Sono presenti dieci blanket nel gioco, più le relative versioni irradiate:
 
 Per una descrizione dei processi di irradiamento si veda la [pagina](https://github.com/RAD750/NuclearEngineering/wiki/irradiamento) dedicata.
 
-Per quanto riguarda i prodotti e gli usi di essi, si veda la [pagina](https://github.com/RAD750/NuclearEngineering/wiki/isotopi) relativa agli isotopi.
+Per quanto riguarda i prodotti e gli usi di essi, si veda la [pagina](https://github.com/RAD750/NuclearEngineering/wiki/isotopo) relativa agli isotopi.
 
 ## Blanket irradiati
 
-Una volta che il processo di irradiamento, il cui tempo divede dall'[isotopo](https://github.com/RAD750/NuclearEngineering/wiki/isotopi) desiderato, è terminato, il blanket assume un aspetto luminescente come sotto, oltre a diventare [radioattivo](https://github.com/RAD750/NuclearEngineering/wiki/radioattività):
+Una volta che il processo di irradiamento, il cui tempo divede dall'[isotopo](https://github.com/RAD750/NuclearEngineering/wiki/isotopo) desiderato, è terminato, il blanket assume un aspetto luminescente come sotto, oltre a diventare [radioattivo](https://github.com/RAD750/NuclearEngineering/wiki/radioattività):
 
 ![immagine](https://user-images.githubusercontent.com/12469744/144979629-48eef6df-8b4f-4d81-bc5a-96b86e33eca3.png)
 
-A questo punto si può inserire nella Blast Furnace Gregtech insieme a dell'acqua per recuperare la polvere di [isotopo](https://github.com/RAD750/NuclearEngineering/wiki/isotopi) desiderata.
+A questo punto si può inserire nella Blast Furnace Gregtech insieme a dell'acqua per recuperare la polvere di [isotopo](https://github.com/RAD750/NuclearEngineering/wiki/isotopo) desiderata.
