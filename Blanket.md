@@ -24,4 +24,6 @@ Una volta che il processo di irradiamento, il cui tempo divede dall'[isotopo](ht
 
 ![immagine](https://user-images.githubusercontent.com/12469744/144979629-48eef6df-8b4f-4d81-bc5a-96b86e33eca3.png)
 
-A questo punto si può inserire nella Blast Furnace Gregtech insieme a dell'acqua per recuperare la polvere di [isotopo](https://github.com/RAD750/NuclearEngineering/wiki/isotopo) desiderata.
+A questo punto si può inserire nella Blast Furnace Gregtech insieme a dell'acqua per recuperare la polvere di [isotopo](https://github.com/RAD750/NuclearEngineering/wiki/isotopo) desiderata, ottenendo allo stesso tempo dell'idrogeno.
+
+![immagine](https://user-images.githubusercontent.com/12469744/144980085-38ae32a0-e343-4a27-a56c-e0e7f9c62a96.png)
