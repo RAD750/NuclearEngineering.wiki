@@ -14,7 +14,7 @@ Iodio-131 |  Plutonium blanket | 8200 | radioterapia | 46000 | beta
 Stronzio-90 | Uranium blanket | 800 | RTG | 5217 | beta
 Plutonio-238 | Lightly enriched uranium blanket | 12000 | RTG | 644 | alfa
 
-## Parametri
+## Radioattività
 
 ![immagine](https://user-images.githubusercontent.com/12469744/144830675-7d6878a9-f835-4a67-8946-560aa2133bfa.png)
 
