@@ -19,3 +19,4 @@ Leggi la [guida rapida](https://github.com/RAD750/NuclearEngineering/wiki/Guida-
 * Quattro [RTG](https://github.com/RAD750/NuclearEngineering/wiki/rtg)
 * Dieci [blanket](https://github.com/RAD750/NuclearEngineering/wiki/blanket) per [irradiamento](https://github.com/RAD750/NuclearEngineering/wiki/irradiamento) 
 * Dieci [isotopi](https://github.com/RAD750/NuclearEngineering/wiki/isotopo)
+* Sistema realistico di simulazione della [radioattività](https://github.com/RAD750/NuclearEngineering/wiki/Isotopo#radioattivit%C3%A0), inclusi tre tipi di decadimento
