@@ -44,7 +44,7 @@ Potente e costosa RTG in grado di alimentare anche qualche macchinario industria
 ### Thermoelectric junction
 Si crafta utilizzando la Minechem:
 
-![immagine](https://user-images.githubusercontent.com/12469744/144825866-b3ce2b92-b79c-4f12-add8-d5f7cacf826d.png)
+![image](https://user-images.githubusercontent.com/65734860/145184286-d1adb6de-40f6-4072-aee0-24bac281181a.png)
 
 E' l'unità base dell'elemento termoelettrico (effetto Seebeck) della RTG.
 
